@@ -1,0 +1,33 @@
+# Hugging Face Spaces - Ignore large files
+# This file tells HF Spaces which files to exclude
+
+# Sample data files (too large, users upload their own)
+samples/
+*.json
+
+# Archive files
+archive/
+
+# Development files
+analyze_docling_json.py
+extract_mongodb_samples.py
+extract_samples_README.md
+start-server.bat
+start-server.sh
+package.json
+
+# Documentation (keep only README.md)
+INSTALL.md
+QUICK_START.md
+GIT_SETUP.md
+HANDOFF_ADITYA.md
+DEPLOY_HF_SPACES.md
+
+# Python files (not needed for static hosting)
+app.py
+requirements_hf.txt
+
+# Git files
+.git/
+.gitignore
+
